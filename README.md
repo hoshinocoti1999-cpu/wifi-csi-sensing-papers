@@ -28,6 +28,7 @@
 | 2022 | SenseFi: A Library and Benchmark on Deep-Learning-Empowered WiFi Human Sensing | 深度学习 WiFi 感知的开源库与基准，统一比较模型、数据集和计算量 | [arXiv:2207.07859](https://arxiv.org/abs/2207.07859) | |
 | 2022 | OPERAnet, a multimodal activity recognition dataset acquired from radio frequency and vision-based sensors | 同步采集 CSI、无源 WiFi 雷达、UWB 与 Kinect 的多模态数据集，含空房、两房间、静态位置和动态路径 | [Scientific Data](https://doi.org/10.1038/s41597-022-01573-2) · CC BY 4.0 | [✅](papers/00_surveys_benchmarks/2022_OPERAnet_Multimodal_Dataset.pdf) |
 | 2023 | Self-Supervised Learning for WiFi CSI-Based Human Activity Recognition: A Systematic Study | 系统比较多种自监督预训练方法在 CSI 动作识别上的效果与少样本适配 | [arXiv:2308.02412](https://arxiv.org/abs/2308.02412) | |
+| 2025 | A Survey on Wi-Fi Sensing Generalizability: Taxonomy, Techniques, Datasets, and Future Research Prospects | 按实验布置、信号预处理、特征学习、模型部署四个阶段整理 Wi-Fi 感知泛化方法，汇总43个公开数据集和 CSI 采集工具；以动作和手势识别为主 | [arXiv:2503.08008](https://arxiv.org/abs/2503.08008) | |
 | 2026 | A Survey on Green Wireless Sensing: Energy-Efficient Sensing via WiFi CSI and Lightweight Learning | 以能效为主线的 CSI 感知与轻量学习综述 | [Energies 19(2):573](https://doi.org/10.3390/en19020573) · CC BY 4.0 | [✅](papers/00_surveys_benchmarks/2026_Green_Wireless_Sensing_Survey.pdf) |
 
 ## 01 存在检测与静止人体 / Presence & Stationary Human
